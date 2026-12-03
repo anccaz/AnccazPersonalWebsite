@@ -97,7 +97,7 @@ export const personalInfo = {
       organization: "WEHack",
       period: "Mar 2024",
       description: "A web application to assist incoming UTD students by recommending 4 student organizations from a database of 350+ organizations based on 6 interest questions.",
-      tech: ["HTML", "CSS", "R", "JavaScript", "PHP", "Database"],
+      tech: ["HTML", "CSS", "R", "JavaScript", "PHP"],
       link: "https://github.com/anccaz/EnchanTobor.git",
     },
     {
