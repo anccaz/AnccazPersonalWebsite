@@ -61,9 +61,17 @@ export const personalInfo = {
   
   export const projects = [
     {
+      name: "WEHack Website",
+      organization: "WEHack",
+      period: "June 2024 – Present",
+      description: "Developed the central production web platform serving 1000+ participants for the largest inclusive hackathon in Dallas.",
+      tech: ["React", "TypeScript", "Tailwind CSS"],
+      link: "https://www.wehackutd.com",
+    },
+    {
       name: "Knight Agent",
-      organization: "YOUR HACKATHON / CLASS / ORG",
-      period: "MONTH YEAR",
+      organization: "HackUTD",
+      period: "November 2027",
       description: "Engineered an out-of-band cyber incident command center with hash-chained audit logs for tamper-evident records, grounded regulatory disclosures, and real-time WebSocket sync across responders.",
       tech: ["SpacetimeDB", "React", "TypeScript", "Nessie API"],
       link: "https://github.com/anccaz/TheKnightAgents",
