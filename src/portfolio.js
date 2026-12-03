@@ -61,6 +61,14 @@ export const personalInfo = {
   
   export const projects = [
     {
+      name: "Knight Agent",
+      organization: "YOUR HACKATHON / CLASS / ORG",
+      period: "MONTH YEAR",
+      description: "Engineered an out-of-band cyber incident command center with hash-chained audit logs for tamper-evident records, grounded regulatory disclosures, and real-time WebSocket sync across responders.",
+      tech: ["SpacetimeDB", "React", "TypeScript", "Nessie API"],
+      link: "https://github.com/anccaz/TheKnightAgents",
+    },
+    {
       name: "ForkCast",
       organization: "Artificial Intelligence Society",
       period: "Sep 2025 – Dec 2025",
